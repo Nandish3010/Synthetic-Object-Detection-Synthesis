@@ -1,0 +1,39 @@
+# Ignore generic Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env/
+venv/
+.venv/
+lib/
+lib64/
+share/
+jupyter_notebook_config.py
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+.spyderproject
+*.suo
+*.user
+
+# Ignore Drive auth and credential files
+credentials.json
+token.pickle
+client_secret.json
+
+# Ignore downloaded data and outputs
+collage_dataset/output/
+collage_dataset/downloaded/
+runs/
+*.mp4
+validation_results/
+images for validation/
+
+# Optional: Ignore large model files if you don't intend to commit them
+# yolov8n.pt
+# yolov8s.pt
+# yolov8s_trained.pt
